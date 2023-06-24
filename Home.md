@@ -6,3 +6,4 @@ Please make a virtual pin (V2) of datastream on Blynk and add a widget of slider
 TTGO will compare the value from V2 and compare it with NTP local time. 
 If it is the multiple of that value, it will show "ON" for 2 second and then turned "OFF".
 Other than that, the display will show "OFF".
+Please add from Arduino library manager: ezTime
